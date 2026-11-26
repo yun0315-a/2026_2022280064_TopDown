@@ -1,0 +1,3757 @@
+fileFormatVersion: 2
+guid: c56e52ca660439a4a9cab43c6ecea493
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8787458126842477198
+    second: Office_Furn1iture_16x16-export_0
+  - first:
+      213: 5485959218057584488
+    second: Office_Furn1iture_16x16-export_1
+  - first:
+      213: 8510230013674723270
+    second: Office_Furn1iture_16x16-export_2
+  - first:
+      213: 2812894441588696804
+    second: Office_Furn1iture_16x16-export_3
+  - first:
+      213: 8205880715589678222
+    second: Office_Furn1iture_16x16-export_4
+  - first:
+      213: -4739035001410135256
+    second: Office_Furn1iture_16x16-export_5
+  - first:
+      213: 4693511042771917394
+    second: Office_Furn1iture_16x16-export_6
+  - first:
+      213: -3842734974045473667
+    second: Office_Furn1iture_16x16-export_7
+  - first:
+      213: -5228850714703690059
+    second: Office_Furn1iture_16x16-export_8
+  - first:
+      213: -6540745274520188252
+    second: Office_Furn1iture_16x16-export_9
+  - first:
+      213: 7096848984894739800
+    second: Office_Furn1iture_16x16-export_10
+  - first:
+      213: -6580283153174555557
+    second: Office_Furn1iture_16x16-export_11
+  - first:
+      213: 3438444231166740867
+    second: Office_Furn1iture_16x16-export_12
+  - first:
+      213: 8093286999087770376
+    second: Office_Furn1iture_16x16-export_13
+  - first:
+      213: 4463324964276279931
+    second: Office_Furn1iture_16x16-export_14
+  - first:
+      213: -929520327840390092
+    second: Office_Furn1iture_16x16-export_15
+  - first:
+      213: -8396678964701675386
+    second: Office_Furn1iture_16x16-export_16
+  - first:
+      213: 9223055283738555754
+    second: Office_Furn1iture_16x16-export_17
+  - first:
+      213: -5423916653913116049
+    second: Office_Furn1iture_16x16-export_18
+  - first:
+      213: 3365973913316879584
+    second: Office_Furn1iture_16x16-export_19
+  - first:
+      213: -6266370250291883038
+    second: Office_Furn1iture_16x16-export_20
+  - first:
+      213: -7317685720176804979
+    second: Office_Furn1iture_16x16-export_21
+  - first:
+      213: 3675417783609999314
+    second: Office_Furn1iture_16x16-export_22
+  - first:
+      213: -670651841477035063
+    second: Office_Furn1iture_16x16-export_23
+  - first:
+      213: 8322623678029806338
+    second: Office_Furn1iture_16x16-export_24
+  - first:
+      213: 109395820967898452
+    second: Office_Furn1iture_16x16-export_25
+  - first:
+      213: -5167406733211381005
+    second: Office_Furn1iture_16x16-export_26
+  - first:
+      213: -7384237151453962845
+    second: Office_Furn1iture_16x16-export_27
+  - first:
+      213: 2087153048464376716
+    second: Office_Furn1iture_16x16-export_28
+  - first:
+      213: -7683169463388062061
+    second: Office_Furn1iture_16x16-export_29
+  - first:
+      213: 4999701807734202327
+    second: Office_Furn1iture_16x16-export_30
+  - first:
+      213: -7023079486094130067
+    second: Office_Furn1iture_16x16-export_31
+  - first:
+      213: 346847133173180842
+    second: Office_Furn1iture_16x16-export_32
+  - first:
+      213: 9155581853668432782
+    second: Office_Furn1iture_16x16-export_33
+  - first:
+      213: -5399122474226202129
+    second: Office_Furn1iture_16x16-export_34
+  - first:
+      213: -2265510923096452352
+    second: Office_Furn1iture_16x16-export_35
+  - first:
+      213: 8282306879329766121
+    second: Office_Furn1iture_16x16-export_36
+  - first:
+      213: 8029471675020377675
+    second: Office_Furn1iture_16x16-export_37
+  - first:
+      213: 740665415890607743
+    second: Office_Furn1iture_16x16-export_38
+  - first:
+      213: 2000448121715311275
+    second: Office_Furn1iture_16x16-export_39
+  - first:
+      213: -7291586300442903744
+    second: Office_Furn1iture_16x16-export_40
+  - first:
+      213: -4353209209149789648
+    second: Office_Furn1iture_16x16-export_41
+  - first:
+      213: 973809710630456232
+    second: Office_Furn1iture_16x16-export_42
+  - first:
+      213: -1960148334976590009
+    second: Office_Furn1iture_16x16-export_43
+  - first:
+      213: -8395106885728460480
+    second: Office_Furn1iture_16x16-export_44
+  - first:
+      213: 4084593291100970131
+    second: Office_Furn1iture_16x16-export_45
+  - first:
+      213: -4162574671465910639
+    second: Office_Furn1iture_16x16-export_46
+  - first:
+      213: 3722666487511441847
+    second: Office_Furn1iture_16x16-export_47
+  - first:
+      213: 791085027992120558
+    second: Office_Furn1iture_16x16-export_48
+  - first:
+      213: 2351582162122170327
+    second: Office_Furn1iture_16x16-export_49
+  - first:
+      213: 5684880332053951783
+    second: Office_Furn1iture_16x16-export_50
+  - first:
+      213: 4066465382417271567
+    second: Office_Furn1iture_16x16-export_51
+  - first:
+      213: -1114828768419178645
+    second: Office_Furn1iture_16x16-export_52
+  - first:
+      213: 4087595969393276088
+    second: Office_Furn1iture_16x16-export_53
+  - first:
+      213: -8199109835990540453
+    second: Office_Furn1iture_16x16-export_54
+  - first:
+      213: 540886601486076236
+    second: Office_Furn1iture_16x16-export_55
+  - first:
+      213: -4130926475481559706
+    second: Office_Furn1iture_16x16-export_56
+  - first:
+      213: 6525937994657759483
+    second: Office_Furn1iture_16x16-export_57
+  - first:
+      213: -8601167999012901313
+    second: Office_Furn1iture_16x16-export_58
+  - first:
+      213: 86292666612885338
+    second: Office_Furn1iture_16x16-export_59
+  - first:
+      213: 5513444541916846180
+    second: Office_Furn1iture_16x16-export_60
+  - first:
+      213: 8634246719820628680
+    second: Office_Furn1iture_16x16-export_61
+  - first:
+      213: -2353903989067549318
+    second: Office_Furn1iture_16x16-export_62
+  - first:
+      213: 835333816823868116
+    second: Office_Furn1iture_16x16-export_63
+  - first:
+      213: -2928810990797950455
+    second: Office_Furn1iture_16x16-export_64
+  - first:
+      213: 8415376510491785241
+    second: Office_Furn1iture_16x16-export_65
+  - first:
+      213: 1204149116800711600
+    second: Office_Furn1iture_16x16-export_66
+  - first:
+      213: -7925624586155028622
+    second: Office_Furn1iture_16x16-export_67
+  - first:
+      213: 829468553506170124
+    second: Office_Furn1iture_16x16-export_68
+  - first:
+      213: -4425721356231654139
+    second: Office_Furn1iture_16x16-export_69
+  - first:
+      213: 2413174788007014476
+    second: Office_Furn1iture_16x16-export_70
+  - first:
+      213: 7074067117665411455
+    second: Office_Furn1iture_16x16-export_71
+  - first:
+      213: -5926837108519372482
+    second: Office_Furn1iture_16x16-export_72
+  - first:
+      213: 7999895323896413670
+    second: Office_Furn1iture_16x16-export_73
+  - first:
+      213: 1911767380767403833
+    second: Office_Furn1iture_16x16-export_74
+  - first:
+      213: 9204995699178005192
+    second: Office_Furn1iture_16x16-export_75
+  - first:
+      213: -3587116628864021154
+    second: Office_Furn1iture_16x16-export_76
+  - first:
+      213: -3454835274775646148
+    second: Office_Furn1iture_16x16-export_77
+  - first:
+      213: -6733036665097124033
+    second: Office_Furn1iture_16x16-export_78
+  - first:
+      213: -488916562459920798
+    second: Office_Furn1iture_16x16-export_79
+  - first:
+      213: 7027155856720655997
+    second: Office_Furn1iture_16x16-export_80
+  - first:
+      213: 8505112025475688496
+    second: Office_Furn1iture_16x16-export_81
+  - first:
+      213: 5087861018019972292
+    second: Office_Furn1iture_16x16-export_82
+  - first:
+      213: -5573669362349168680
+    second: Office_Furn1iture_16x16-export_83
+  - first:
+      213: -1100510830078973843
+    second: Office_Furn1iture_16x16-export_84
+  - first:
+      213: -4001406180906863626
+    second: Office_Furn1iture_16x16-export_85
+  - first:
+      213: 7805564566711291932
+    second: Office_Furn1iture_16x16-export_86
+  - first:
+      213: 7957079840826393541
+    second: Office_Furn1iture_16x16-export_87
+  - first:
+      213: -4704471951746173136
+    second: Office_Furn1iture_16x16-export_88
+  - first:
+      213: -9036340556509280691
+    second: Office_Furn1iture_16x16-export_89
+  - first:
+      213: 2046616244217390699
+    second: Office_Furn1iture_16x16-export_90
+  - first:
+      213: -3093205634198468915
+    second: Office_Furn1iture_16x16-export_91
+  - first:
+      213: 7660509657141262979
+    second: Office_Furn1iture_16x16-export_92
+  - first:
+      213: -3744258593282098415
+    second: Office_Furn1iture_16x16-export_93
+  - first:
+      213: 2187658100810247671
+    second: Office_Furn1iture_16x16-export_94
+  - first:
+      213: -2334435345263276525
+    second: Office_Furn1iture_16x16-export_95
+  - first:
+      213: 2715170959692434458
+    second: Office_Furn1iture_16x16-export_96
+  - first:
+      213: 5865757129080901664
+    second: Office_Furn1iture_16x16-export_97
+  - first:
+      213: 7733442263323591180
+    second: Office_Furn1iture_16x16-export_98
+  - first:
+      213: 1018485479866376820
+    second: Office_Furn1iture_16x16-export_99
+  - first:
+      213: 2077266344158203820
+    second: Office_Furn1iture_16x16-export_100
+  - first:
+      213: 5149057299995175177
+    second: Office_Furn1iture_16x16-export_101
+  - first:
+      213: 551162751127780805
+    second: Office_Furn1iture_16x16-export_102
+  - first:
+      213: 2337858653217943956
+    second: Office_Furn1iture_16x16-export_103
+  - first:
+      213: 5393631272181991253
+    second: Office_Furn1iture_16x16-export_104
+  - first:
+      213: 6857535376540615735
+    second: Office_Furn1iture_16x16-export_105
+  - first:
+      213: -908426654195962814
+    second: Office_Furn1iture_16x16-export_106
+  - first:
+      213: 1779924582224771527
+    second: Office_Furn1iture_16x16-export_107
+  - first:
+      213: -4148886385627941119
+    second: Office_Furn1iture_16x16-export_108
+  - first:
+      213: 6993546130206847636
+    second: Office_Furn1iture_16x16-export_109
+  - first:
+      213: 5444536560577583003
+    second: Office_Furn1iture_16x16-export_110
+  - first:
+      213: 4450045873856351462
+    second: Office_Furn1iture_16x16-export_111
+  - first:
+      213: 7962933441305572016
+    second: Office_Furn1iture_16x16-export_112
+  - first:
+      213: -8283728912489033661
+    second: Office_Furn1iture_16x16-export_113
+  - first:
+      213: 4081109790280638619
+    second: Office_Furn1iture_16x16-export_114
+  - first:
+      213: -8426362079018747842
+    second: Office_Furn1iture_16x16-export_115
+  - first:
+      213: 8185487915873704493
+    second: Office_Furn1iture_16x16-export_116
+  - first:
+      213: -6531587015034715294
+    second: Office_Furn1iture_16x16-export_117
+  - first:
+      213: -5350373573513679035
+    second: Office_Furn1iture_16x16-export_118
+  - first:
+      213: 3582458530284660058
+    second: Office_Furn1iture_16x16-export_119
+  - first:
+      213: 768741810848785271
+    second: Office_Furn1iture_16x16-export_120
+  - first:
+      213: -462707459346426209
+    second: Office_Furn1iture_16x16-export_121
+  - first:
+      213: -4310266850932592111
+    second: Office_Furn1iture_16x16-export_122
+  - first:
+      213: -299623070952425841
+    second: Office_Furn1iture_16x16-export_123
+  - first:
+      213: -6199276383368372974
+    second: Office_Furn1iture_16x16-export_124
+  - first:
+      213: -3743704324378037251
+    second: Office_Furn1iture_16x16-export_125
+  - first:
+      213: -8130558676105789218
+    second: Office_Furn1iture_16x16-export_126
+  - first:
+      213: -1623670713575580184
+    second: Office_Furn1iture_16x16-export_127
+  - first:
+      213: 8214294368220337035
+    second: Office_Furn1iture_16x16-export_128
+  - first:
+      213: 3702366892039167473
+    second: Office_Furn1iture_16x16-export_129
+  - first:
+      213: 143183295984727274
+    second: Office_Furn1iture_16x16-export_130
+  - first:
+      213: -7133659800395024713
+    second: Office_Furn1iture_16x16-export_131
+  - first:
+      213: -1286118590657340113
+    second: Office_Furn1iture_16x16-export_132
+  - first:
+      213: -1157763749260794153
+    second: Office_Furn1iture_16x16-export_133
+  - first:
+      213: 8527901817536374288
+    second: Office_Furn1iture_16x16-export_134
+  - first:
+      213: -5420898896881281754
+    second: Office_Furn1iture_16x16-export_135
+  - first:
+      213: -7030642248507547518
+    second: Office_Furn1iture_16x16-export_136
+  - first:
+      213: 5058767788270370130
+    second: Office_Furn1iture_16x16-export_137
+  - first:
+      213: 8777799908037802812
+    second: Office_Furn1iture_16x16-export_138
+  - first:
+      213: -2402445988931588997
+    second: Office_Furn1iture_16x16-export_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 244
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ab011cb9253f970800000000000000
+      internalID: 8787458126842477198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 244
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f1a9cc7da022c40800000000000000
+      internalID: 5485959218057584488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_2
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 244
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c713f9bb196a1670800000000000000
+      internalID: 8510230013674723270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 244
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6a09d5798690720800000000000000
+      internalID: 2812894441588696804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 234
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8473f1c80521e170800000000000000
+      internalID: 8205880715589678222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_5
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 234
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b5ec256c09b3eb0800000000000000
+      internalID: -4739035001410135256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_6
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 244
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a1bc51d63b22140800000000000000
+      internalID: 4693511042771917394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_7
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 238
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74bc0a96ecdbaac0800000000000000
+      internalID: -3842734974045473667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_8
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 246
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b60a868af36f67b0800000000000000
+      internalID: -5228850714703690059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_9
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 246
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aac8e1c3da9a35a0800000000000000
+      internalID: -6540745274520188252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_10
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 213
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8551e311d821d7260800000000000000
+      internalID: 7096848984894739800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_11
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 213
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b541b8506532ea4a0800000000000000
+      internalID: -6580283153174555557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_12
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 213
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3894fa28fcec7bf20800000000000000
+      internalID: 3438444231166740867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_13
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 205
+        width: 11
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80be9e545a1215070800000000000000
+      internalID: 8093286999087770376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_14
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 223
+        width: 97
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a12d4486ae0fd30800000000000000
+      internalID: 4463324964276279931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_15
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 217
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434a197cf2ea913f0800000000000000
+      internalID: -929520327840390092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68046f718f0097b80800000000000000
+      internalID: -8396678964701675386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_17
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 234
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65b60b2aefdeff70800000000000000
+      internalID: 9223055283738555754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_18
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 234
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62fe285a806ab4b0800000000000000
+      internalID: -5423916653913116049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_19
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 190
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eceb72c07756be20800000000000000
+      internalID: 3365973913316879584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_20
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 234
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3d64045716909a0800000000000000
+      internalID: -6266370250291883038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_21
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 234
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bb9e6bb9b527a90800000000000000
+      internalID: -7317685720176804979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_22
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 234
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df3a314005b10330800000000000000
+      internalID: 3675417783609999314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_23
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 190
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbbcc414bd51b6f0800000000000000
+      internalID: -670651841477035063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_24
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 234
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bb838d326ef7370800000000000000
+      internalID: 8322623678029806338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_25
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d24b86be6a48100800000000000000
+      internalID: 109395820967898452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_26
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 152
+        width: 30
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f259f844fea948b0800000000000000
+      internalID: -5167406733211381005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_27
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 181
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad18522f6be58990800000000000000
+      internalID: -7384237151453962845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_28
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 180
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83c79da3ae07fc10800000000000000
+      internalID: 2087153048464376716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_29
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 180
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e30a98416ef5590800000000000000
+      internalID: -7683169463388062061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_30
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 192
+        width: 97
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df10e8fd42826540800000000000000
+      internalID: 4999701807734202327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_31
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 148
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64c602da62098e90800000000000000
+      internalID: -7023079486094130067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_32
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 175
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9662441af30d400800000000000000
+      internalID: 346847133173180842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_33
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 160
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b5be300392f0f70800000000000000
+      internalID: 9155581853668432782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_34
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 160
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe94be827b67215b0800000000000000
+      internalID: -5399122474226202129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_35
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 160
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003911291d94f80e0800000000000000
+      internalID: -2265510923096452352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_36
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 160
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea8937a93aa0f270800000000000000
+      internalID: 8282306879329766121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_37
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 148
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e76ab42f96e6f60800000000000000
+      internalID: 8029471675020377675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_38
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 149
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e9393854f574a00800000000000000
+      internalID: 740665415890607743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_39
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 144
+        width: 16
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba24076c7f403cb10800000000000000
+      internalID: 2000448121715311275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_40
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 148
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bfef864e41fca90800000000000000
+      internalID: -7291586300442903744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_41
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 148
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03aeaafd94b4693c0800000000000000
+      internalID: -4353209209149789648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_42
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 148
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab44f8b5caa38d00800000000000000
+      internalID: 973809710630456232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_43
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 148
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f95a289772cc4e0800000000000000
+      internalID: -1960148334976590009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_44
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 148
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04128b044c69e7b80800000000000000
+      internalID: -8395106885728460480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_45
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 159
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c540805f36fa830800000000000000
+      internalID: 4084593291100970131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_46
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 149
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e6c3cf3609b36c0800000000000000
+      internalID: -4162574671465910639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_47
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 148
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1ee55627199a330800000000000000
+      internalID: 3722666487511441847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 131
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeca99044af7afa00800000000000000
+      internalID: 791085027992120558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_49
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 138
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfdf69648f72a020800000000000000
+      internalID: 2351582162122170327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_50
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 139
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7253eaeca80c4ee40800000000000000
+      internalID: 5684880332053951783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_51
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 131
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b876268bcfe6830800000000000000
+      internalID: 4066465382417271567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_52
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 138
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b671df844255780f0800000000000000
+      internalID: -1114828768419178645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_53
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 139
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4310d80ee0ab830800000000000000
+      internalID: 4087595969393276088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_54
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 131
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f5f5f7b09e63e80800000000000000
+      internalID: -8199109835990540453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_55
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 138
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4988519f7d918700800000000000000
+      internalID: 540886601486076236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_56
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 139
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d4aa3d1400ca6c0800000000000000
+      internalID: -4130926475481559706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_57
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 131
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf00dcdb70ac09a50800000000000000
+      internalID: 6525937994657759483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_58
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 138
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ee06d964382a880800000000000000
+      internalID: -8601167999012901313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_59
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 139
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57ae2c19b2923100800000000000000
+      internalID: 86292666612885338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_60
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 129
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46815c17990b38c40800000000000000
+      internalID: 5513444541916846180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_61
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 127
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c28dfd35a103d770800000000000000
+      internalID: 8634246719820628680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_62
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 139
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75f0402bc0455fd0800000000000000
+      internalID: -2353903989067549318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_63
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 127
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da68ac3ea3b79b00800000000000000
+      internalID: 835333816823868116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_64
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 138
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9027a3fdbe5ca57d0800000000000000
+      internalID: -2928810990797950455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_65
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 139
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9187707895c69c470800000000000000
+      internalID: 8415376510491785241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_66
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 131
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbb18bed3ff5b010800000000000000
+      internalID: 1204149116800711600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_67
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 134
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f802f3e66820290800000000000000
+      internalID: -7925624586155028622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_68
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 138
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05a714314dd28b00800000000000000
+      internalID: 829468553506170124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_69
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 129
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505c3feffdda492c0800000000000000
+      internalID: -4425721356231654139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_70
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 138
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4036142fa15d7120800000000000000
+      internalID: 2413174788007014476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_71
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 139
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71e7b140922c2260800000000000000
+      internalID: 7074067117665411455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_72
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 128
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3979113d05afbda0800000000000000
+      internalID: -5926837108519372482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_73
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 106
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed772d6966550f60800000000000000
+      internalID: 7999895323896413670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_74
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 106
+        width: 16
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fe1d7cd46f78a10800000000000000
+      internalID: 1911767380767403833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_75
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 106
+        width: 16
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2e08871d6bebf70800000000000000
+      internalID: 9204995699178005192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_76
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 106
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5dc9a07e60083ec0800000000000000
+      internalID: -3587116628864021154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_77
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 118
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3032814f95fd00d0800000000000000
+      internalID: -3454835274775646148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_78
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 116
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37843583d27f82a0800000000000000
+      internalID: -6733036665097124033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_79
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 127
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26675c11af40739f0800000000000000
+      internalID: -488916562459920798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_80
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 131
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76f32d2509758160800000000000000
+      internalID: 7027155856720655997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_81
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 131
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038a16d335a380670800000000000000
+      internalID: 8505112025475688496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_82
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 128
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c443a5a3a6bb9640800000000000000
+      internalID: 5087861018019972292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_83
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 127
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d723b9de3956a2b0800000000000000
+      internalID: -5573669362349168680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_84
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 129
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d682ca51b333ab0f0800000000000000
+      internalID: -1100510830078973843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_85
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 97
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f37ef067462878c0800000000000000
+      internalID: -4001406180906863626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_86
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 97
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10d3362e9fe25c60800000000000000
+      internalID: 7805564566711291932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_87
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c301e1f4f93d6e60800000000000000
+      internalID: 7957079840826393541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_88
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 108
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037716c6fab56beb0800000000000000
+      internalID: -4704471951746173136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_89
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 95
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d460fc3f328789280800000000000000
+      internalID: -9036340556509280691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_90
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 97
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b662f1471aa076c10800000000000000
+      internalID: 2046616244217390699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_91
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 97
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc60d5c3dd9b215d0800000000000000
+      internalID: -3093205634198468915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_92
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 97
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38aba5032f89f4a60800000000000000
+      internalID: 7660509657141262979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_93
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 97
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b7738b5a8b90cc0800000000000000
+      internalID: -3744258593282098415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_94
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 97
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdecc4b37f1c5e10800000000000000
+      internalID: 2187658100810247671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_95
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 97
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e477efb6b6a9fd0800000000000000
+      internalID: -2334435345263276525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_96
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 107
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c8cec2a993ea520800000000000000
+      internalID: 2715170959692434458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_97
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 110
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0201591e70b576150800000000000000
+      internalID: 5865757129080901664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_98
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 110
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c024564d3c4b25b60800000000000000
+      internalID: 7733442263323591180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_99
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 106
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4722454d523622e00800000000000000
+      internalID: 1018485479866376820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_100
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 75
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf8c63fbbee3dc10800000000000000
+      internalID: 2077266344158203820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_101
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 54
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909285e5550257740800000000000000
+      internalID: 5149057299995175177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_102
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 53
+        width: 19
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdf56a1a9f16a700800000000000000
+      internalID: 551162751127780805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_103
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 87
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491f0200f0eb17020800000000000000
+      internalID: 2337858653217943956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_104
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 86
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55788dbb0170ada40800000000000000
+      internalID: 5393631272181991253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_105
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734c069971cda2f50800000000000000
+      internalID: 6857535376540615735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_106
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 63
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c272465ce9463f0800000000000000
+      internalID: -908426654195962814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_107
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 63
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c93e722aff83b810800000000000000
+      internalID: 1779924582224771527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_108
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 86
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107313360d13c66c0800000000000000
+      internalID: -4148886385627941119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_109
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 64
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492794be6211e0160800000000000000
+      internalID: 6993546130206847636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_110
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 43
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b979adbc721ee8b40800000000000000
+      internalID: 5444536560577583003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_111
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 55
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec8669152db1cd30800000000000000
+      internalID: 4450045873856351462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_112
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 20
+        width: 42
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2f81386c5028e60800000000000000
+      internalID: 7962933441305572016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_113
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 22
+        width: 31
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340557371784a0d80800000000000000
+      internalID: -8283728912489033661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_114
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 54
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90eb0b4bb303a830800000000000000
+      internalID: 4081109790280638619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_115
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 53
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38f34b755c8f0b80800000000000000
+      internalID: -8426362079018747842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_116
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 47
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a97e214e1b89170800000000000000
+      internalID: 8185487915873704493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_117
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 36
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2634d4537342b55a0800000000000000
+      internalID: -6531587015034715294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_118
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 54
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f64171597afb5b0800000000000000
+      internalID: -5350373573513679035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_119
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 65
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a556f287d0377b130800000000000000
+      internalID: 3582458530284660058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_120
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 43
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773e1af9a9e1baa00800000000000000
+      internalID: 768741810848785271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_121
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 21
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f969bba64022499f0800000000000000
+      internalID: -462707459346426209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_122
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 22
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1127507c22bde24c0800000000000000
+      internalID: -4310266850932592111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_123
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 21
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f867e59876687dbf0800000000000000
+      internalID: -299623070952425841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_124
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 23
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d1cd879feb7f9a0800000000000000
+      internalID: -6199276383368372974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_125
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 22
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df37a5180c0bb0cc0800000000000000
+      internalID: -3743704324378037251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_126
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 21
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed08e3d26f37a2f80800000000000000
+      internalID: -8130558676105789218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_127
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 21
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed5f1da6109779e0800000000000000
+      internalID: -1623670713575580184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_128
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 24
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83d34ae4390ff170800000000000000
+      internalID: 8214294368220337035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_129
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 3
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd59248213716330800000000000000
+      internalID: 3702366892039167473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_130
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae470f6f270bcf100800000000000000
+      internalID: 143183295984727274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_131
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 0
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b678f01536200d90800000000000000
+      internalID: -7133659800395024713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_132
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2dd7d8b4f9c62ee0800000000000000
+      internalID: -1286118590657340113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_133
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d66c7f010cceefe0800000000000000
+      internalID: -1157763749260794153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_134
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 2
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016e9a13581395670800000000000000
+      internalID: 8527901817536374288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_135
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 2
+        width: 65
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6259518ac2915c4b0800000000000000
+      internalID: -5420898896881281754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_136
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 4
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280aadaff142e6e90800000000000000
+      internalID: -7030642248507547518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_137
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 0
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d3b0d308a543640800000000000000
+      internalID: 5058767788270370130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_138
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 0
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bbc04728201d970800000000000000
+      internalID: 8777799908037802812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Office_Furn1iture_16x16-export_139
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 0
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cabad0a1cc8aed0800000000000000
+      internalID: -2402445988931588997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Office_Furn1iture_16x16-export_0: 8787458126842477198
+      Office_Furn1iture_16x16-export_1: 5485959218057584488
+      Office_Furn1iture_16x16-export_10: 7096848984894739800
+      Office_Furn1iture_16x16-export_100: 2077266344158203820
+      Office_Furn1iture_16x16-export_101: 5149057299995175177
+      Office_Furn1iture_16x16-export_102: 551162751127780805
+      Office_Furn1iture_16x16-export_103: 2337858653217943956
+      Office_Furn1iture_16x16-export_104: 5393631272181991253
+      Office_Furn1iture_16x16-export_105: 6857535376540615735
+      Office_Furn1iture_16x16-export_106: -908426654195962814
+      Office_Furn1iture_16x16-export_107: 1779924582224771527
+      Office_Furn1iture_16x16-export_108: -4148886385627941119
+      Office_Furn1iture_16x16-export_109: 6993546130206847636
+      Office_Furn1iture_16x16-export_11: -6580283153174555557
+      Office_Furn1iture_16x16-export_110: 5444536560577583003
+      Office_Furn1iture_16x16-export_111: 4450045873856351462
+      Office_Furn1iture_16x16-export_112: 7962933441305572016
+      Office_Furn1iture_16x16-export_113: -8283728912489033661
+      Office_Furn1iture_16x16-export_114: 4081109790280638619
+      Office_Furn1iture_16x16-export_115: -8426362079018747842
+      Office_Furn1iture_16x16-export_116: 8185487915873704493
+      Office_Furn1iture_16x16-export_117: -6531587015034715294
+      Office_Furn1iture_16x16-export_118: -5350373573513679035
+      Office_Furn1iture_16x16-export_119: 3582458530284660058
+      Office_Furn1iture_16x16-export_12: 3438444231166740867
+      Office_Furn1iture_16x16-export_120: 768741810848785271
+      Office_Furn1iture_16x16-export_121: -462707459346426209
+      Office_Furn1iture_16x16-export_122: -4310266850932592111
+      Office_Furn1iture_16x16-export_123: -299623070952425841
+      Office_Furn1iture_16x16-export_124: -6199276383368372974
+      Office_Furn1iture_16x16-export_125: -3743704324378037251
+      Office_Furn1iture_16x16-export_126: -8130558676105789218
+      Office_Furn1iture_16x16-export_127: -1623670713575580184
+      Office_Furn1iture_16x16-export_128: 8214294368220337035
+      Office_Furn1iture_16x16-export_129: 3702366892039167473
+      Office_Furn1iture_16x16-export_13: 8093286999087770376
+      Office_Furn1iture_16x16-export_130: 143183295984727274
+      Office_Furn1iture_16x16-export_131: -7133659800395024713
+      Office_Furn1iture_16x16-export_132: -1286118590657340113
+      Office_Furn1iture_16x16-export_133: -1157763749260794153
+      Office_Furn1iture_16x16-export_134: 8527901817536374288
+      Office_Furn1iture_16x16-export_135: -5420898896881281754
+      Office_Furn1iture_16x16-export_136: -7030642248507547518
+      Office_Furn1iture_16x16-export_137: 5058767788270370130
+      Office_Furn1iture_16x16-export_138: 8777799908037802812
+      Office_Furn1iture_16x16-export_139: -2402445988931588997
+      Office_Furn1iture_16x16-export_14: 4463324964276279931
+      Office_Furn1iture_16x16-export_15: -929520327840390092
+      Office_Furn1iture_16x16-export_16: -8396678964701675386
+      Office_Furn1iture_16x16-export_17: 9223055283738555754
+      Office_Furn1iture_16x16-export_18: -5423916653913116049
+      Office_Furn1iture_16x16-export_19: 3365973913316879584
+      Office_Furn1iture_16x16-export_2: 8510230013674723270
+      Office_Furn1iture_16x16-export_20: -6266370250291883038
+      Office_Furn1iture_16x16-export_21: -7317685720176804979
+      Office_Furn1iture_16x16-export_22: 3675417783609999314
+      Office_Furn1iture_16x16-export_23: -670651841477035063
+      Office_Furn1iture_16x16-export_24: 8322623678029806338
+      Office_Furn1iture_16x16-export_25: 109395820967898452
+      Office_Furn1iture_16x16-export_26: -5167406733211381005
+      Office_Furn1iture_16x16-export_27: -7384237151453962845
+      Office_Furn1iture_16x16-export_28: 2087153048464376716
+      Office_Furn1iture_16x16-export_29: -7683169463388062061
+      Office_Furn1iture_16x16-export_3: 2812894441588696804
+      Office_Furn1iture_16x16-export_30: 4999701807734202327
+      Office_Furn1iture_16x16-export_31: -7023079486094130067
+      Office_Furn1iture_16x16-export_32: 346847133173180842
+      Office_Furn1iture_16x16-export_33: 9155581853668432782
+      Office_Furn1iture_16x16-export_34: -5399122474226202129
+      Office_Furn1iture_16x16-export_35: -2265510923096452352
+      Office_Furn1iture_16x16-export_36: 8282306879329766121
+      Office_Furn1iture_16x16-export_37: 8029471675020377675
+      Office_Furn1iture_16x16-export_38: 740665415890607743
+      Office_Furn1iture_16x16-export_39: 2000448121715311275
+      Office_Furn1iture_16x16-export_4: 8205880715589678222
+      Office_Furn1iture_16x16-export_40: -7291586300442903744
+      Office_Furn1iture_16x16-export_41: -4353209209149789648
+      Office_Furn1iture_16x16-export_42: 973809710630456232
+      Office_Furn1iture_16x16-export_43: -1960148334976590009
+      Office_Furn1iture_16x16-export_44: -8395106885728460480
+      Office_Furn1iture_16x16-export_45: 4084593291100970131
+      Office_Furn1iture_16x16-export_46: -4162574671465910639
+      Office_Furn1iture_16x16-export_47: 3722666487511441847
+      Office_Furn1iture_16x16-export_48: 791085027992120558
+      Office_Furn1iture_16x16-export_49: 2351582162122170327
+      Office_Furn1iture_16x16-export_5: -4739035001410135256
+      Office_Furn1iture_16x16-export_50: 5684880332053951783
+      Office_Furn1iture_16x16-export_51: 4066465382417271567
+      Office_Furn1iture_16x16-export_52: -1114828768419178645
+      Office_Furn1iture_16x16-export_53: 4087595969393276088
+      Office_Furn1iture_16x16-export_54: -8199109835990540453
+      Office_Furn1iture_16x16-export_55: 540886601486076236
+      Office_Furn1iture_16x16-export_56: -4130926475481559706
+      Office_Furn1iture_16x16-export_57: 6525937994657759483
+      Office_Furn1iture_16x16-export_58: -8601167999012901313
+      Office_Furn1iture_16x16-export_59: 86292666612885338
+      Office_Furn1iture_16x16-export_6: 4693511042771917394
+      Office_Furn1iture_16x16-export_60: 5513444541916846180
+      Office_Furn1iture_16x16-export_61: 8634246719820628680
+      Office_Furn1iture_16x16-export_62: -2353903989067549318
+      Office_Furn1iture_16x16-export_63: 835333816823868116
+      Office_Furn1iture_16x16-export_64: -2928810990797950455
+      Office_Furn1iture_16x16-export_65: 8415376510491785241
+      Office_Furn1iture_16x16-export_66: 1204149116800711600
+      Office_Furn1iture_16x16-export_67: -7925624586155028622
+      Office_Furn1iture_16x16-export_68: 829468553506170124
+      Office_Furn1iture_16x16-export_69: -4425721356231654139
+      Office_Furn1iture_16x16-export_7: -3842734974045473667
+      Office_Furn1iture_16x16-export_70: 2413174788007014476
+      Office_Furn1iture_16x16-export_71: 7074067117665411455
+      Office_Furn1iture_16x16-export_72: -5926837108519372482
+      Office_Furn1iture_16x16-export_73: 7999895323896413670
+      Office_Furn1iture_16x16-export_74: 1911767380767403833
+      Office_Furn1iture_16x16-export_75: 9204995699178005192
+      Office_Furn1iture_16x16-export_76: -3587116628864021154
+      Office_Furn1iture_16x16-export_77: -3454835274775646148
+      Office_Furn1iture_16x16-export_78: -6733036665097124033
+      Office_Furn1iture_16x16-export_79: -488916562459920798
+      Office_Furn1iture_16x16-export_8: -5228850714703690059
+      Office_Furn1iture_16x16-export_80: 7027155856720655997
+      Office_Furn1iture_16x16-export_81: 8505112025475688496
+      Office_Furn1iture_16x16-export_82: 5087861018019972292
+      Office_Furn1iture_16x16-export_83: -5573669362349168680
+      Office_Furn1iture_16x16-export_84: -1100510830078973843
+      Office_Furn1iture_16x16-export_85: -4001406180906863626
+      Office_Furn1iture_16x16-export_86: 7805564566711291932
+      Office_Furn1iture_16x16-export_87: 7957079840826393541
+      Office_Furn1iture_16x16-export_88: -4704471951746173136
+      Office_Furn1iture_16x16-export_89: -9036340556509280691
+      Office_Furn1iture_16x16-export_9: -6540745274520188252
+      Office_Furn1iture_16x16-export_90: 2046616244217390699
+      Office_Furn1iture_16x16-export_91: -3093205634198468915
+      Office_Furn1iture_16x16-export_92: 7660509657141262979
+      Office_Furn1iture_16x16-export_93: -3744258593282098415
+      Office_Furn1iture_16x16-export_94: 2187658100810247671
+      Office_Furn1iture_16x16-export_95: -2334435345263276525
+      Office_Furn1iture_16x16-export_96: 2715170959692434458
+      Office_Furn1iture_16x16-export_97: 5865757129080901664
+      Office_Furn1iture_16x16-export_98: 7733442263323591180
+      Office_Furn1iture_16x16-export_99: 1018485479866376820
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

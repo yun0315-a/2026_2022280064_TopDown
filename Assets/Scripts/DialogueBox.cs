@@ -1,78 +1,233 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
+
 public class DialogueBox : MonoBehaviour
 {
     public GameObject panel;
     public TMP_Text nameText;
     public TMP_Text bodyText;
+
     public GameObject choicePanel;
     public TMP_Text choiceText1;
     public TMP_Text choiceText2;
+
     public bool isOpen = false;
     public Talk nearTalk;
-    
-    public Door nearDoor;   // 추가
+    public Door nearDoor;
 
     private Talk current;
     private int index = 0;
     private bool choosing = false;
-    void Update()
-    {
-        Keyboard kb = Keyboard.current;
-        if (choosing)
-        {
-            if (kb.digit1Key.wasPressedThisFrame) { Choose(1); }
-            else if (kb.digit2Key.wasPressedThisFrame) { Choose(2); }
-        }
-        else if (kb.eKey.wasPressedThisFrame)
-        {
-            if (isOpen) { Next(); }
-            else if (nearTalk != null) { Open(nearTalk); }
-            else if (nearDoor != null) { nearDoor.Use(); }   // 추가
+    public MemoryNotificationUI memoryNotificationUI;
 
+    
+void Update()
+{
+    Keyboard kb = Keyboard.current;
+
+    if (kb == null)
+        return;
+
+    // 선택지 입력
+    if (choosing)
+    {
+        if (kb.digit1Key.wasPressedThisFrame ||
+            kb.numpad1Key.wasPressedThisFrame)
+        {
+            Debug.Log("1번 선택 입력 감지");
+            Choose(1);
+        }
+        else if (kb.digit2Key.wasPressedThisFrame ||
+                 kb.numpad2Key.wasPressedThisFrame)
+        {
+            Debug.Log("2번 선택 입력 감지");
+            Choose(2);
+        }
+
+        return;
+    }
+
+    // 대화 및 상호작용
+    if (kb.eKey.wasPressedThisFrame)
+    {
+        if (isOpen)
+        {
+            Next();
+        }
+        else if (nearTalk != null)
+        {
+            nearTalk.Say();
+        }
+        else if (nearDoor != null)
+        {
+            nearDoor.Use();
         }
     }
+}
+
+
     public void Open(Talk talk)
     {
+        if (talk == null ||
+            talk.lines == null ||
+            talk.lines.Length == 0)
+        {
+            Debug.LogWarning("대화 내용이 없습니다.");
+            return;
+        }
+
         current = talk;
         index = 0;
+        choosing = false;
         isOpen = true;
+
+        choicePanel.SetActive(false);
         panel.SetActive(true);
+
         ShowLine();
     }
+
     void ShowLine()
     {
         nameText.text = current.lines[index].speaker;
         bodyText.text = current.lines[index].text;
-        bool last = index == current.lines.Length - 1;
-        if (last && current.choice1 != "") { ShowChoices(); }
+
+        bool last =
+            index == current.lines.Length - 1;
+
+        if (last &&
+            !string.IsNullOrEmpty(current.choice1))
+        {
+            ShowChoices();
+        }
     }
+
     void Next()
     {
-        index += 1;
-        if (index < current.lines.Length) { ShowLine(); }
-        else { Close(); }
+        index++;
+
+        if (index < current.lines.Length)
+        {
+            ShowLine();
+        }
+        else
+        {
+            Close(true);
+        }
     }
+
     void ShowChoices()
     {
         choosing = true;
+
         choiceText1.text = "1. " + current.choice1;
         choiceText2.text = "2. " + current.choice2;
+
         choicePanel.SetActive(true);
     }
-    void Choose(int number)
+
+    
+void Choose(int number)
+{
+    Talk chosen = current;
+
+    if (chosen == null)
+        return;
+
+    // 플레이어 선택 기억
+    if (chosen.rememberChoice)
     {
-        Talk chosen = current;
-        Close();
-        if (number == 1) { chosen.onChoice1.Invoke(); }
-        else { chosen.onChoice2.Invoke(); }
-    }
-    void Close()
+        if (ChoiceMemoryManager.Instance != null)
+        {
+            string choiceId = number == 1
+                ? chosen.choice1Id
+                : chosen.choice2Id;
+
+            ChoiceMemoryManager.Instance.Remember(
+                chosen.memoryId,
+                choiceId
+            );
+
+            if (chosen.showMemoryNotification &&
+    memoryNotificationUI != null)
+{
+    string characterName = number == 1
+        ? chosen.choice1RememberCharacter
+        : chosen.choice2RememberCharacter;
+
+    if (!string.IsNullOrWhiteSpace(characterName))
     {
-        choosing = false;
-        isOpen = false;
-        panel.SetActive(false);
-        choicePanel.SetActive(false);
+        memoryNotificationUI.Show(characterName);
     }
+}
+        }
+        else
+        {
+            Debug.LogWarning(
+                "ChoiceMemoryManager가 씬에 없습니다."
+            );
+        }
+    }
+
+    // 기존 대화 종료
+    Close(false);
+
+    // 기존 UnityEvent 실행
+    if (number == 1)
+    {
+        chosen.onChoice1.Invoke();
+    }
+    else
+    {
+        chosen.onChoice2.Invoke();
+    }
+}
+
+
+    void Close(bool completed)
+{
+    Talk finishedTalk = current;
+
+    choosing = false;
+    isOpen = false;
+
+    panel.SetActive(false);
+    choicePanel.SetActive(false);
+
+    current = null;
+
+    if (!completed || finishedTalk == null)
+        return;
+
+    // 기존 퀘스트 처리
+    QuestDialogueSelector selector =
+        finishedTalk.GetComponent<QuestDialogueSelector>();
+
+    if (selector != null && selector.questManager != null)
+    {
+        QuestManager quest = selector.questManager;
+
+        if (selector.npcType == QuestDialogueSelector.NPCType.Guard)
+        {
+            if (quest.questState == QuestManager.QuestState.SearchingKey)
+                quest.BlockedByGuard();
+
+            else if (quest.questState == QuestManager.QuestState.HasPermit)
+                quest.OpenPassage();
+        }
+        else if (selector.npcType == QuestDialogueSelector.NPCType.Elder)
+        {
+            if (quest.questState == QuestManager.QuestState.BlockedByGuard)
+                quest.GetPermit();
+        }
+    }
+
+   Debug.Log(
+    $"대화 종료 이벤트 실행: {finishedTalk.gameObject.name}"
+);
+
+finishedTalk.onDialogueEnd?.Invoke();
+}
 }
