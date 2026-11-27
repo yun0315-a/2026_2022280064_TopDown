@@ -1,4 +1,4 @@
-
+using UnityEngine.UI;   // 맨 위 using 줄들 아래에 추가
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
@@ -21,17 +21,17 @@ public class DialogueBox : MonoBehaviour
     private int index = 0;
     private bool choosing = false;
     public MemoryNotificationUI memoryNotificationUI;
+    public Image portraitImage;   // public 변수들 아래에 추가
 
-    
-void Update()
+    void Update()
 {
     Keyboard kb = Keyboard.current;
 
     if (kb == null)
         return;
-
-    // 선택지 입력
-    if (choosing)
+        if (Time.timeScale == 0f) { return; }
+        // 선택지 입력
+        if (choosing)
     {
         if (kb.digit1Key.wasPressedThisFrame ||
             kb.numpad1Key.wasPressedThisFrame)
@@ -93,6 +93,10 @@ void Update()
     {
         nameText.text = current.lines[index].speaker;
         bodyText.text = current.lines[index].text;
+        Sprite face = current.lines[index].portrait;   // 추가
+        portraitImage.sprite = face;   // 추가
+        portraitImage.gameObject.SetActive(face != null);   // 추가
+        // 아래 두 줄(bool last ...)은 그대로
 
         bool last =
             index == current.lines.Length - 1;

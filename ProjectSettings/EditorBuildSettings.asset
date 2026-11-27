@@ -8,6 +8,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/stage01.unity
+    guid: 8104850e960af7b45a29c1a0237e305b
+  - enabled: 1
+    path: Assets/Scenes/Prologue01.unity
+    guid: ea52aa72e61b58346beeabf822a1d88a
   m_configObjects:
     com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: c62e4712f245c0a41ae8ab5560297eeb, type: 2}
     com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: f00925a11aef0584b91acff861afe917, type: 2}
