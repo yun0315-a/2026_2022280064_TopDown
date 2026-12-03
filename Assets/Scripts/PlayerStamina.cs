@@ -25,6 +25,16 @@ public class PlayerStamina : MonoBehaviour
         UpdateUI();
     }
 
+    public void RestoreStamina(float amount, bool wasExhausted)
+    {
+        stamina = Mathf.Clamp(amount, 0f, maxStamina);
+        exhausted = wasExhausted;
+        IsRunning = false;
+        UpdateUI();
+    }
+
+    public bool IsExhausted => exhausted;
+
     public void UpdateStamina(bool isMoving)
     {
         Keyboard kb = Keyboard.current;

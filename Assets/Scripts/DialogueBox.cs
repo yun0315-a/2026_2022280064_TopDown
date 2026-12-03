@@ -2,6 +2,7 @@ using UnityEngine.UI;   // 맨 위 using 줄들 아래에 추가
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
+using System.Collections.Generic;
 
 public class DialogueBox : MonoBehaviour
 {
@@ -22,14 +23,23 @@ public class DialogueBox : MonoBehaviour
     private bool choosing = false;
     public MemoryNotificationUI memoryNotificationUI;
     public Image portraitImage;   // public 변수들 아래에 추가
+    private readonly Queue<Talk> pendingDialogues = new();
+    public bool HasPendingDialogue => isOpen || pendingDialogues.Count > 0;
 
     void Update()
 {
+    if (Time.timeScale == 0f) return;
+
+    if (!isOpen && pendingDialogues.Count > 0)
+    {
+        BeginDialogue(pendingDialogues.Dequeue());
+        return;
+    }
+
     Keyboard kb = Keyboard.current;
 
     if (kb == null)
         return;
-        if (Time.timeScale == 0f) { return; }
         // 선택지 입력
         if (choosing)
     {
@@ -70,6 +80,22 @@ public class DialogueBox : MonoBehaviour
 
     public void Open(Talk talk)
     {
+        if (talk == null) return;
+        if (isOpen || Time.timeScale == 0f)
+        {
+            if (talk != current && !pendingDialogues.Contains(talk))
+                pendingDialogues.Enqueue(talk);
+            return;
+        }
+
+        BeginDialogue(talk);
+    }
+
+    private void BeginDialogue(Talk talk)
+    {
+        if (talk != null && talk.TryGetComponent(out QuestDialogueSelector selector))
+            selector.PrepareDialogue();
+
         if (talk == null ||
             talk.lines == null ||
             talk.lines.Length == 0)
@@ -86,6 +112,7 @@ public class DialogueBox : MonoBehaviour
         choicePanel.SetActive(false);
         panel.SetActive(true);
 
+        talk.onDialogueStart?.Invoke();
         ShowLine();
     }
 

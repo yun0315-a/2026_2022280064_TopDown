@@ -15,6 +15,7 @@ public class Talk : MonoBehaviour
     public UnityEvent onChoice2;
 
     [Header("대화 종료 이벤트")]
+    public UnityEvent onDialogueStart;
     public UnityEvent onDialogueEnd;
 
     [Header("선택 기억 시스템")]
@@ -65,15 +66,6 @@ public class Talk : MonoBehaviour
         {
             nextInteractionTalk.Say();
             return;
-        }
-
-        // 기존 퀘스트 대화 시스템 유지
-        QuestDialogueSelector selector =
-            GetComponent<QuestDialogueSelector>();
-
-        if (selector != null)
-        {
-            selector.PrepareDialogue();
         }
 
         // 대화창 실행

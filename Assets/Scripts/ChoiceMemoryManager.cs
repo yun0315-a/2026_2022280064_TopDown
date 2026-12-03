@@ -62,4 +62,13 @@ public class ChoiceMemoryManager : MonoBehaviour
         memories.Clear();
         Debug.Log("모든 선택 기억을 초기화했습니다.");
     }
+
+    public Dictionary<string, string> CaptureMemories() => new(memories);
+
+    public void RestoreMemories(Dictionary<string, string> saved)
+    {
+        memories.Clear();
+        foreach (var entry in saved)
+            memories.Add(entry.Key, entry.Value);
+    }
 }

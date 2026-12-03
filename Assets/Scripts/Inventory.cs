@@ -13,6 +13,12 @@ public class Inventory : MonoBehaviour
         UpdateUI();
     }
 
+    public void RestoreKeys(int count)
+    {
+        keys = Mathf.Max(0, count);
+        UpdateUI();
+    }
+
     // 열쇠 반환 또는 사용
     public bool RemoveKey()
     {
