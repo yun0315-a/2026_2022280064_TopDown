@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "2026_2022280064_TopDown.slnx"
+    "dotnet.defaultSolution": "2026_2022280064_TopDown-main.slnx"
 }
